@@ -1,4 +1,4 @@
-# PADMA DEVELOPERS — KENISIS Real Estate Website Demo
+# KENISIS DEV — Real Estate Website Demo
 
 A premium, responsive real-estate website concept built with HTML, CSS and vanilla JavaScript.
 
